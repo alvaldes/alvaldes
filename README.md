@@ -1,8 +1,8 @@
 # Hi, I'm Angel 👋
 
-Full-stack software engineer based in Mexico, working with Angular, React and Spring Boot. I built and maintained Lurraldebus and LurTicket, public transportation apps for the Basque Country (Spain). I also build macOS tools and LLM-powered products, and I'm pursuing a Master's in Software Engineering, researching how LLMs can automate requirements engineering.
+Applied AI Engineer in Mexico: I automate business processes with LLMs, agents and evals, on a full-stack base of Python/FastAPI, TypeScript and Angular/React. For almost two years I built the ticket-office management system behind Lurraldebus and LurTicket, public transportation apps for the Basque Country (Spain), fully remote from Havana. My M.Sc. thesis, Storico, turns natural language user stories into structured Kanban tasks with multiple LLM providers. I also build macOS tools and write about working with AI coding agents at alvaldes.dev.
 
-[alvaldes.dev](https://www.alvaldes.dev/) · [Blog](https://www.alvaldes.dev/blog/) · [LinkedIn](https://www.linkedin.com/in/alvaldes/) · [CV](https://drive.google.com/file/d/1556Ps7OBVB0a0qEFa8fXScy93bq-U-3Q/view?usp=sharing) · [alvaldes.dev@gmail.com](mailto:alvaldes.dev@gmail.com)
+[alvaldes.dev](https://www.alvaldes.dev/) · [Blog](https://www.alvaldes.dev/blog/) · [LinkedIn](https://www.linkedin.com/in/alvaldes/) · [CV](https://www.alvaldes.dev/cv/) · [alvaldes.dev@gmail.com](mailto:alvaldes.dev@gmail.com)
 
 ## What I'm building
 
