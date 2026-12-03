@@ -1,5 +1,7 @@
 # Hi, I'm Angel 👋
 
+Applied AI Engineer in Mexico: I automate business processes with LLMs, agents and evals, on a full-stack base of Python/FastAPI, TypeScript and Angular/React.
+
 I came to it from full-stack work: almost two years fully remote from Havana for a company in Madrid, building the ticket office system behind Lurraldebus and LurTicket for the Basque Country, in Angular and Spring Boot. My M.Sc. thesis, Storico, turns a user story written in plain language into Kanban tasks with several LLM providers. I also build macOS tools and write about working with AI coding agents at alvaldes.dev.
 
 [alvaldes.dev](https://www.alvaldes.dev/) · [Blog](https://www.alvaldes.dev/blog/) · [LinkedIn](https://www.linkedin.com/in/alvaldes/) · [CV](https://www.alvaldes.dev/cv/) · [alvaldes.dev@gmail.com](mailto:alvaldes.dev@gmail.com)
